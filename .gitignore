@@ -1,0 +1,107 @@
+# ==========================================================
+# Architectural Intelligence Platform
+# Monorepo (.NET 10 + Vue 3)
+# ==========================================================
+
+# ==========================================================
+# .NET / Backend
+# ==========================================================
+
+**/bin/
+**/obj/
+**/TestResults/
+*.trx
+*.coverage
+*.coveragexml
+*.coverlet.core
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider / ReSharper
+.idea/
+*.DotSettings.user
+_ReSharper*/
+*.sln.iml
+
+# ==========================================================
+# Frontend (Vue / Node)
+# ==========================================================
+
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.vite/
+frontend/.cache/
+frontend/coverage/
+frontend/*.tsbuildinfo
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ==========================================================
+# VS Code
+# ==========================================================
+
+.vscode/
+!.vscode/extensions.json
+
+# ==========================================================
+# Environment / Secrets
+# ==========================================================
+
+.env
+.env.*
+!.env.example
+
+**/appsettings.Development.json
+**/secrets.json
+
+# ==========================================================
+# Docker / Containers
+# ==========================================================
+
+docker-compose.override.yml
+docker-compose.local.yml
+
+# ==========================================================
+# AI / Temporary
+# ==========================================================
+
+.ai/
+.cache/
+temp/
+tmp/
+
+# ==========================================================
+# Operating System
+# ==========================================================
+
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==========================================================
+# Archives
+# ==========================================================
+
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+
+# ==========================================================
+# Generated files
+# ==========================================================
+
+*.log
+*.pid
+*.seed

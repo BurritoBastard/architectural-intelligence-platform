@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Aip.AI/Aip.AI.csproj" />
+    <Project Path="src/Aip.Api/Aip.Api.csproj" />
+    <Project Path="src/Aip.Application/Aip.Application.csproj" />
+    <Project Path="src/Aip.Contracts/Aip.Contracts.csproj" />
+    <Project Path="src/Aip.Database/Aip.Database.csproj" />
+    <Project Path="src/Aip.Domain/Aip.Domain.csproj" />
+    <Project Path="src/Aip.Infrastructure/Aip.Infrastructure.csproj" />
+    <Project Path="src/Aip.SharedKernel/Aip.SharedKernel.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Aip.ArchitectureTests/Aip.ArchitectureTests.csproj" />
+    <Project Path="tests/Aip.IntegrationTests/Aip.IntegrationTests.csproj" />
+    <Project Path="tests/Aip.UnitTests/Aip.UnitTests.csproj" />
+  </Folder>
+</Solution>

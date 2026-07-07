@@ -1,0 +1,37 @@
+.# Auto detect text files
+* text=auto
+
+# PowerShell
+*.ps1 text eol=crlf
+
+# Shell
+*.sh text eol=lf
+
+# YAML
+*.yml text eol=lf
+*.yaml text eol=lf
+
+# JSON
+*.json text eol=lf
+
+# Markdown
+*.md text eol=lf
+
+# C#
+*.cs text eol=lf
+*.csproj text eol=lf
+
+# TypeScript
+*.ts text eol=lf
+*.tsx text eol=lf
+
+# Vue
+*.vue text eol=lf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
